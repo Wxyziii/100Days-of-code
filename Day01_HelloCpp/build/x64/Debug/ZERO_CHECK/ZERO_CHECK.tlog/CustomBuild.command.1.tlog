@@ -1,0 +1,10 @@
+^C:\USERS\MARCEL\ONEDRIVE - ROGALAND FYLKESKOMMUNE EES\2ITA\UTVIKLING\100 DAYS OF CODE\DAY01_HELLOCPP\BUILD\CMAKEFILES\91B20C26DE66352370976A1F4A9ACE54\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day01_HelloCpp" "-BC:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day01_HelloCpp/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day01_HelloCpp/build/Day01_HelloCpp.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

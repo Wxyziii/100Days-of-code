@@ -1,0 +1,10 @@
+^C:\USERS\MARCEL\ONEDRIVE - ROGALAND FYLKESKOMMUNE EES\2ITA\UTVIKLING\100 DAYS OF CODE\DAY02_DATATYPES\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day02_DataTypes" "-BC:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day02_DataTypes/build" --check-stamp-file "C:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day02_DataTypes/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

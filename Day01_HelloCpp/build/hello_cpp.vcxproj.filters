@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\marcel\OneDrive - Rogaland Fylkeskommune EES\2ITA\Utvikling\100 Days of Code\Day01_HelloCpp\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\marcel\OneDrive - Rogaland Fylkeskommune EES\2ITA\Utvikling\100 Days of Code\Day01_HelloCpp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E84DB6B7-9F6C-34E1-9DAC-8CE2EDD2E2B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

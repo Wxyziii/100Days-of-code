@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\marcel\OneDrive - Rogaland Fylkeskommune EES\2ITA\Utvikling\100 Days of Code\Day01_HelloCpp\build\CMakeFiles\91b20c26de66352370976a1f4a9ace54\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{FBAD20A3-6A68-3EF2-8AA7-9DA891E4B1CF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

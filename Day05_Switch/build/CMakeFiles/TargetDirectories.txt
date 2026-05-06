@@ -1,0 +1,3 @@
+C:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day05_Switch/build/CMakeFiles/switch_demo.dir
+C:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day05_Switch/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/marcel/OneDrive - Rogaland Fylkeskommune EES/2ITA/Utvikling/100 Days of Code/Day05_Switch/build/CMakeFiles/ZERO_CHECK.dir
